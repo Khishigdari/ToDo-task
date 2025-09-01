@@ -3,6 +3,8 @@ export const TodoRow = ({ handleOnChangeCheckbox, todo, todos, setTodos }) => {
   const handleDeleteTodo = (index) => {
     const newTodos = todos.filter((el, i) => index !== i);
     setTodos(newTodos);
+    // const newTodos = todos.filter((el, i) => index !== i);
+    // setTodos(newTodos);
   };
   console.log(handleDeleteTodo, "clicked");
 

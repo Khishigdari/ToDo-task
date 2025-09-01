@@ -52,6 +52,7 @@ export default function Home() {
               <TodoRow
                 key={todo.id}
                 todo={todo}
+                todos={todos}
                 handleOnChangeCheckbox={handleOnChangeCheckbox}
                 setTodos={setTodos}
                 handleDeleteTodo={handleDeleteTodo}

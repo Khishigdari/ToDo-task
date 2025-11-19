@@ -29,9 +29,10 @@ export default function Home() {
       return !todo.isDone;
     });
     setTodos(newTodos);
+    console.log(newTodos, "clear clicked");
   };
   const handleDeleteTodo = (index) => {
-    const newTodos = todos.filter((el, i) => index !== i);
+    const newTodos = todos.filter((todo, i) => index !== i);
     setTodos(newTodos);
   };
 
